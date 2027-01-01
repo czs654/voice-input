@@ -1,0 +1,27 @@
+{
+  "api_key": "YOUR_DASHSCOPE_API_KEY",
+  "trigger": "alt_r",
+  "mode": "tap",
+  "asr_model": "qwen-audio-3.1-realtime-flash",
+  "asr_mode": "stream",
+  "sample_rate": 16000,
+  "channels": 1,
+  "capture_rate": "auto",
+  "max_seconds": 300,
+  "input_device": 0,
+  "language_hints": ["zh", "en"],
+  "polish": true,
+  "polish_mode": "local",
+  "polish_model": "deepseek-v4.1-flash",
+  "polish_temperature": 0.3,
+  "polish_skip_chars": 22,
+  "auto_paste": true,
+  "history": true,
+  "save_audio": true,
+  "keep_takes": 20,
+  "remote": {
+    "enabled": true,
+    "keys": ["0x74"],
+    "mode": "hold"
+  }
+}

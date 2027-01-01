@@ -1,0 +1,18 @@
+# Rust build output
+/target/
+**/*.rs.bk
+
+# Local configs / secrets / logs / recordings
+config.json
+*.local.json
+.env
+*.log
+*.wav
+*.out
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
